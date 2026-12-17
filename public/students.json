@@ -1,0 +1,5 @@
+[
+  {"id":"S001","name":"Aarav Sharma","department":"BCA","semester":"5","section":"A","email":"aarav@example.com"},
+  {"id":"S002","name":"Priya Das","department":"BCA","semester":"5","section":"A","email":"priya@example.com"},
+  {"id":"S003","name":"Rohan Sen","department":"BCA","semester":"5","section":"B","email":"rohan@example.com"}
+]

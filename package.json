@@ -1,0 +1,9 @@
+{
+  "name": "assignment-13-attendance-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "test": "vitest run", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1", "@reduxjs/toolkit": "^2.2.7", "react-redux": "^9.1.2" },
+  "devDependencies": { "vite": "^5.4.0", "vitest": "^2.1.9", "@vitejs/plugin-react": "^4.3.0" }
+}
